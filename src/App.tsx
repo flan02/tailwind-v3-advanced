@@ -1,11 +1,12 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 import './App.css'
 
-import Cn from './components/chapters/Cn'
+import HowProsUseTailwind from './components/chapters/HowProsUseTailwind'
 
 
 //import TailwindGridDocs from './components/chapters/TailwindGridDocs'
 //import ButtonHoverShining from './components/util/ButtonHoverShining'
+//import Cn from './components/chapters/Cn'
 
 function App() {
 
@@ -17,7 +18,8 @@ function App() {
       {/*<DevelopTools />*/}
 
       {/* utility fc popularized by shadcnUI */}
-      <Cn />
+      {/*<Cn />*/}
+      <HowProsUseTailwind />
     </>
   )
 }

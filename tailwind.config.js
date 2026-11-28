@@ -3,6 +3,15 @@ export default {
   darkMode: "class",
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
+    /*
+    // ! If I declare props outside the extend props. These new props will be the only available to use.
+    colors: {
+      terciary: "#bc44ee",
+    },
+    spacing: {},
+    fontSize: {},
+    fontFamily: {},
+    */
     extend: {
       colors: {
         SoftOrange: "hsl(35, 77%, 62%)",
@@ -19,6 +28,9 @@ export default {
         "sea-blue": "#243cff",
         "sea-blue-light": "#3b5dff",
         "sea-blue-dark": "#0019ca",
+      },
+      fontSize: {
+        special: ["2.5rem", "3.5rem"], // ? [fontsize, line-height]
       },
       fontFamily: {
         body: ["Nunito"],
