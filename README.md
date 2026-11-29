@@ -51,3 +51,5 @@ https://tailwindcomponents.com/
 https://www.hover.dev/components
 
 https://bennettfeely.com/clippy/
+
+https://www.cssportal.com/css-shapes-generator/
