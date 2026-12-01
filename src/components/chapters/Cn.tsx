@@ -9,7 +9,8 @@ import { cn } from '../../utils/utils'
 type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement>
 
 export const MyButton = ({ className, ...props }: ButtonProps) => {
-  const [pending, setPending] = React.useState(true)
+  // const [pending, setPending] = React.useState(true)
+  const [pending] = React.useState(true)
 
   return (
     <button className={cn("px-4 py-2 text-white bg-blue-500",
