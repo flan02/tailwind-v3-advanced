@@ -30,12 +30,12 @@ apartado de extends
     small: '680px',
 }
 
-# Excelentes librerias frontend para react efecto parallax, componentes gratis tailwind y float elements
+## Excelentes librerias frontend para react efecto parallax, componentes gratis tailwind y float elements
 - Atropos JS: https://atroposjs.com/
 - Floting UI: https://floating-ui.com/
 - UI Verse: https://uiverse.io/
 
-# Herramientas online para enriquecer el ecosistema de Tailwind
+## Herramientas online para enriquecer el ecosistema de Tailwind
 https://www.tailwindtoolbox.com/
 
 https://gradient-designer.csspost.com/
@@ -53,3 +53,6 @@ https://www.hover.dev/components
 https://bennettfeely.com/clippy/
 
 https://www.cssportal.com/css-shapes-generator/
+
+## Tailwindcss plugins
+https://tailwindcss.com/docs/plugins
